@@ -1,0 +1,261 @@
+/* Modern CSS Boilerplate */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+}
+
+html:focus-within {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: antiquewhite;
+    min-height: 100vh;
+    text-rendering: optimizeSpeed;
+    line-height: 1.5;
+    font-family: system-ui, -apple-system, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+.container {
+
+    width: 18%;
+    display: grid;
+    flex-wrap: wrap;
+    grid-template-columns: repeat(4, 8fr);
+    grid-template-areas:
+        "Screen Screen Screen Screen"
+        "add sub multiply divide"
+        "seven eight nine equal "
+        "four five six equal"
+        "one two three equal"
+        "zero dot AC equal";
+
+}
+
+.container>div {
+    min-height: auto;
+    min-width: auto;
+    border: 1px solid black;
+}
+
+.Screen {
+    grid-area: Screen;
+    background-color: black;
+    font-size: 60px;
+    padding-right   : 10px;
+    color: white;
+    background-color: black;
+    justify-content: right;
+    align-items: right;
+    display: flex;
+    caret-color: transparent;
+    overflow: hidden;
+}
+
+#add {
+    border-radius: 5%;
+    font-size: 40px;
+    grid-area: add;
+    background: gray;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+#sub {
+    border-radius: 5%;
+    font-size: 40px;
+    grid-area: sub;
+    background: gray;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+#multiply {
+    border-radius: 5%;
+    font-size: 40px;
+    grid-area: multiply;
+    background: gray;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+
+}
+
+#divide {
+    border-radius: 5%;
+    font-size: 40px;
+    grid-area: divide;
+    background: gray;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+
+}
+
+#seven {
+    border-radius: 5%;
+    font-size: 40px;
+    grid-area: seven;
+    background: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+#eight {
+    border-radius: 5%;
+    font-size: 40px;
+    grid-area: eight;
+    background: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+#nine {
+    border-radius: 5%;
+    font-size: 40px;
+    grid-area: nine;
+    background: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+#equal {
+    font-size: 40px;
+    grid-area: equal;
+    background: darkorange;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+#four {
+    border-radius: 5%;
+    font-size: 40px;
+    grid-area: four;
+    background: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+#five {
+    border-radius: 5%;
+    font-size: 40px;
+    grid-area: five;
+    background: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+#six {
+    border-radius: 5%;
+    font-size: 40px;
+    grid-area: six;
+    background: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+
+}
+
+#one {
+    border-radius: 5%;
+    font-size: 40px;
+    grid-area: one;
+    background: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+#two {
+    border-radius: 5%;
+    font-size: 40px;
+    grid-area: two;
+    background: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+
+}
+
+#three {
+    border-radius: 5%;
+    font-size: 40px;
+    grid-area: three;
+    background: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+#zero {
+    border-radius: 5%;
+    font-size: 40px;
+    grid-area: zero;
+    background: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+#dot {
+    border-radius: 5%;
+    font-size: 40px;
+    grid-area: dot;
+    background: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+#AC {
+    border-radius: 5%;
+    font-size: 40px;
+    grid-area: AC;
+    background: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
