@@ -69,16 +69,16 @@ ol {
 .container>div {
     min-height: auto;
     min-width: auto;
-    border: 1px solid black;
+    border: 1px solid rgb(198, 78, 78);
 }
 
 .Screen {
     grid-area: Screen;
-    background-color: black;
+    background-color: rgb(211, 96, 96);
     font-size: 60px;
     padding-right   : 10px;
     color: white;
-    background-color: black;
+    background-color: rgb(180, 115, 115);
     justify-content: right;
     align-items: right;
     display: flex;
@@ -132,7 +132,7 @@ ol {
     border-radius: 5%;
     font-size: 40px;
     grid-area: seven;
-    background: white;
+    background: rgb(118, 45, 45);
     justify-content: center;
     align-items: center;
     display: flex;
@@ -142,7 +142,7 @@ ol {
     border-radius: 5%;
     font-size: 40px;
     grid-area: eight;
-    background: white;
+    background: rgb(118, 45, 45);
     justify-content: center;
     align-items: center;
     display: flex;
@@ -152,7 +152,7 @@ ol {
     border-radius: 5%;
     font-size: 40px;
     grid-area: nine;
-    background: white;
+    background:rgb(118, 45, 45);
     justify-content: center;
     align-items: center;
     display: flex;
@@ -161,7 +161,7 @@ ol {
 #equal {
     font-size: 40px;
     grid-area: equal;
-    background: darkorange;
+    background: rgb(214, 189, 160);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -172,7 +172,7 @@ ol {
     border-radius: 5%;
     font-size: 40px;
     grid-area: four;
-    background: white;
+    background: rgb(118, 45, 45);
     justify-content: center;
     align-items: center;
     display: flex;
@@ -182,7 +182,7 @@ ol {
     border-radius: 5%;
     font-size: 40px;
     grid-area: five;
-    background: white;
+    background: rgb(118, 45, 45);
     justify-content: center;
     align-items: center;
     display: flex;
@@ -192,7 +192,7 @@ ol {
     border-radius: 5%;
     font-size: 40px;
     grid-area: six;
-    background: white;
+    background:rgb(118, 45, 45);
     justify-content: center;
     align-items: center;
     display: flex;
@@ -203,7 +203,7 @@ ol {
     border-radius: 5%;
     font-size: 40px;
     grid-area: one;
-    background: white;
+    background: rgb(118, 45, 45);
     justify-content: center;
     align-items: center;
     display: flex;
@@ -213,7 +213,7 @@ ol {
     border-radius: 5%;
     font-size: 40px;
     grid-area: two;
-    background: white;
+    background: rgb(118, 45, 45);
     justify-content: center;
     align-items: center;
     display: flex;
@@ -224,7 +224,7 @@ ol {
     border-radius: 5%;
     font-size: 40px;
     grid-area: three;
-    background: white;
+    background: rgb(118, 45, 45);
     justify-content: center;
     align-items: center;
     display: flex;
@@ -234,7 +234,7 @@ ol {
     border-radius: 5%;
     font-size: 40px;
     grid-area: zero;
-    background: white;
+    background: rgb(118, 45, 45);
     justify-content: center;
     align-items: center;
     display: flex;
@@ -244,7 +244,7 @@ ol {
     border-radius: 5%;
     font-size: 40px;
     grid-area: dot;
-    background: white;
+    background: rgb(118, 45, 45);
     justify-content: center;
     align-items: center;
     display: flex;
@@ -254,7 +254,7 @@ ol {
     border-radius: 5%;
     font-size: 40px;
     grid-area: AC;
-    background: white;
+    background: rgb(118, 45, 45);
     justify-content: center;
     align-items: center;
     display: flex;
